@@ -23,7 +23,7 @@ OLLAMA_ORIGINS="*" ollama serve
 ```bash
 cd backend
 pip install -r requirements.txt
-uvicorn app.main:app --reload --port 8000
+uvicorn app.main:app --port 8000
 ```
 
 ### 4. Start the frontend
