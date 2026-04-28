@@ -1,0 +1,17 @@
+[
+  {
+    "id": "safety_calorie_limits",
+    "title": "Safety Limits and Disclaimers",
+    "content": "SAFETY: Never recommend below 1200 kcal/day for women or 1500 kcal/day for men. Never recommend extreme weight loss above 1kg/week sustained. Always recommend consulting a doctor before starting a new diet if the person has diabetes, heart disease, kidney disease, eating disorder history, is pregnant, or is on medication. This AI assistant does not replace a registered dietitian or medical professional. For clinical populations (diabetes, renal disease, eating disorders) always state that a registered dietitian is required. Do not recommend specific supplements beyond food-first approach without noting individual variation."
+  },
+  {
+    "id": "safety_dietary_restrictions",
+    "title": "Dietary Restriction Substitutions",
+    "content": "Common substitutions for dietary restrictions. Gluten-free: replace wheat bread with rice cakes or GF bread, pasta with rice or GF pasta, soy sauce with tamari, regular oats with certified GF oats. Dairy-free: replace milk with oat/almond/soy milk, yogurt with coconut yogurt, cheese with nutritional yeast for flavour, butter with olive oil or vegan butter. Vegetarian: replace meat protein with eggs, dairy, legumes, tofu, tempeh. Vegan: replace all animal products with legumes, tofu, tempeh, seitan, plant milks, nutritional yeast, flaxseeds for omega-3. Halal: ensure no pork or alcohol in cooking, use halal certified meats only. Keto: replace grains and sugars with non-starchy vegetables, nuts, seeds, full fat dairy, fatty meats."
+  },
+  {
+    "id": "safety_workout_precautions",
+    "title": "Exercise Safety and Contraindications",
+    "content": "Exercise safety guidelines. Beginners: start with 2-3 days per week, not 6. Allow 48h recovery between strength sessions for same muscle group. Warning signs to stop exercising: chest pain, severe shortness of breath, dizziness, joint pain (not muscle burn). Lower back considerations: avoid heavy deadlifts and squats without coaching for those with back pain, substitute leg press and cable rows. Knee considerations: avoid deep squats if painful, substitute leg press and step-ups. Pregnancy: consult GP, avoid supine position after first trimester, no high impact, no contact sports. Post-surgery: always follow physiotherapist clearance. Overtraining signs: persistent fatigue, declining performance, elevated resting heart rate, mood changes."
+  }
+]

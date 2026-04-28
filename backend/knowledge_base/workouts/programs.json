@@ -1,0 +1,51 @@
+[
+  {
+    "id": "workout_beginner_fullbody",
+    "activity": "Sedentary",
+    "goal": "General Wellness",
+    "title": "Beginner Full Body Program",
+    "content": "Beginner full body workout for sedentary individuals. 3 days per week, 30-40 minutes. Day 1 (Monday): Bodyweight squats 3x15, Push-ups 3x10 (on knees if needed), Dumbbell rows 3x12, Plank 3x20s, Walking 20 min. Day 2 (Wednesday): Rest or light walk. Day 3 (Friday): Glute bridges 3x15, Dumbbell shoulder press 3x12, Lat pulldowns or band pulls 3x12, Dead bug 3x10, Stationary bike 15 min. Rest weekends. Progress: add 1 rep per set each week. Focus on form before weight. Suitable for complete beginners aged 18-65."
+  },
+  {
+    "id": "workout_weight_loss_cardio",
+    "activity": "Lightly Active",
+    "goal": "Weight Loss",
+    "title": "Weight Loss Cardio + Strength Program",
+    "content": "Weight loss program combining cardio for calorie burn with strength for metabolic rate. 4 days per week. Monday: Strength full body — compound movements squats, deadlifts, rows, press 4x10. Wednesday: HIIT cardio 20 min — 40s work 20s rest, burpees, jump squats, mountain climbers, 400m repeats. Friday: Strength upper/lower split 4x12 moderate weight. Saturday: LISS steady state cardio 45 min zone 2 walking, cycling, or swimming. Calorie burn estimate 400-600 kcal per session. Aim for 1-1.5% body weight per week loss maximum."
+  },
+  {
+    "id": "workout_muscle_gain_ppl",
+    "activity": "Moderately Active",
+    "goal": "Muscle Gain",
+    "title": "Push Pull Legs Hypertrophy Program",
+    "content": "Push Pull Legs (PPL) split for muscle hypertrophy. 6 days per week, rest day Sunday. Push day: Bench press 4x8-12, Overhead press 3x10, Incline dumbbell press 3x12, Lateral raises 4x15, Tricep pushdowns 3x12. Pull day: Barbell rows 4x8-12, Pull-ups 3x max, Cable rows 3x12, Face pulls 3x15, Bicep curls 3x12. Legs day: Squats 4x8-12, Romanian deadlift 3x10, Leg press 3x15, Leg curls 3x12, Calf raises 4x15. Progressive overload: increase weight when all reps achieved. Rest 90-120s between sets for hypertrophy."
+  },
+  {
+    "id": "workout_athlete_endurance",
+    "activity": "Athlete",
+    "goal": "Athletic Performance",
+    "title": "Endurance Base Building Program",
+    "content": "12-week endurance base building for runners and cyclists. Week 1-4 base: 80% zone 2 (conversational pace), 20% tempo. Week 5-8 build: introduce intervals 4x1000m at 5k pace, long run +10% per week. Week 9-12 peak: race-specific training, taper 2 weeks before event. Weekly structure: Monday easy 30 min, Tuesday intervals, Wednesday rest, Thursday tempo 20 min, Friday easy 30 min, Saturday long slow 60-120 min, Sunday complete rest. Cross train: cycling, swimming for active recovery. Monitor HRV for overtraining signs."
+  },
+  {
+    "id": "workout_home_no_equipment",
+    "activity": "Lightly Active",
+    "goal": "General Wellness",
+    "title": "Home Workout No Equipment",
+    "content": "Complete home workout requiring zero equipment. Suitable for small spaces, travel, beginners. Full body circuit 3x per week: Warm up 5 min light movement. Circuit (40s work, 20s rest): Squats, Push-ups, Reverse lunges, Pike push-ups, Glute bridges, Superman holds, Mountain climbers, Side plank each side. Complete 3-4 rounds. Cool down stretching 5 min. Progress by increasing rounds, reducing rest, or adding jump variations. Can be done in living room, hotel room. No gym membership needed. Builds strength, cardiovascular fitness, flexibility simultaneously."
+  },
+  {
+    "id": "workout_strength_intermediate",
+    "activity": "Very Active",
+    "goal": "Muscle Gain",
+    "title": "Intermediate 5x5 Strength Program",
+    "content": "5x5 strength program for intermediate lifters. 3 days per week, alternating Workout A and B. Workout A: Squat 5x5, Bench Press 5x5, Barbell Row 5x5. Workout B: Squat 5x5, Overhead Press 5x5, Deadlift 1x5. Add 2.5kg per session upper body, 5kg per session lower body. Eat at caloric surplus of 300-500 kcal. Sleep 8 hours minimum for recovery. Deload every 4-6 weeks: reduce weight 40-50%. Suitable for those with 1+ years training experience. Expected strength gains: 20-30% on main lifts in 12 weeks."
+  },
+  {
+    "id": "workout_yoga_flexibility",
+    "activity": "Sedentary",
+    "goal": "General Wellness",
+    "title": "Beginner Yoga and Flexibility Routine",
+    "content": "Beginner yoga and flexibility routine for stress reduction and mobility. Daily 20-30 minute practice. Morning flow: Cat-cow 10 reps, Child's pose 30s, Downward dog 30s, Low lunge each side, Warrior 1 and 2, Tree pose. Evening wind-down: Seated forward fold, Supine twist each side, Legs up the wall 5 min, Savasana 5 min. Benefits: reduced cortisol and stress, improved sleep, better posture, reduced injury risk, mental clarity. Suitable for all fitness levels. Use yoga blocks and straps to modify poses. Practice barefoot on non-slip mat."
+  }
+]

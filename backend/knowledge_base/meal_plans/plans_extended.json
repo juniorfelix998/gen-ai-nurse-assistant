@@ -1,0 +1,74 @@
+[
+  {
+    "id": "meal_wl_1500_female",
+    "goal": "Weight Loss",
+    "title": "1500 kcal Female Weight Loss Plan",
+    "content": "Evidence-based 1500 kcal weight loss plan for sedentary to lightly active women. Creates a 300-500 kcal deficit for 0.5kg/week loss. Breakfast: 2 scrambled eggs with wholegrain toast and sliced tomato (380 kcal, 22g protein, 35g carbs, 14g fat). Morning snack: 150g low-fat Greek yogurt with a handful of strawberries (130 kcal, 14g protein). Lunch: Tuna and avocado wrap in wholegrain tortilla with mixed leaves (460 kcal, 32g protein, 38g carbs, 18g fat). Afternoon snack: 1 medium apple with 10 almonds (160 kcal, 3g protein). Dinner: 150g baked chicken breast with roasted sweet potato wedges and steamed broccoli (420 kcal, 40g protein, 32g carbs, 9g fat). Daily total: 1550 kcal, 111g protein, 148g carbs, 52g fat."
+  },
+  {
+    "id": "meal_wl_1800_male",
+    "goal": "Weight Loss",
+    "title": "1800 kcal Male Weight Loss Plan",
+    "content": "1800 kcal weight loss plan for moderately active men aiming for sustainable fat loss. Breakfast: Overnight oats with banana, chia seeds and protein powder (520 kcal, 35g protein, 65g carbs, 12g fat). Lunch: Large grilled chicken and quinoa bowl with roasted peppers, cucumber, feta and tzatziki dressing (580 kcal, 48g protein, 52g carbs, 16g fat). Post-workout snack: Protein shake with oat milk and banana (320 kcal, 30g protein, 40g carbs, 4g fat). Dinner: Lean beef stir fry with mixed vegetables, brown rice, soy sauce, ginger, garlic (580 kcal, 42g protein, 58g carbs, 14g fat). Total: 2000 kcal, 155g protein, 215g carbs, 46g fat. Adjust portions down by 10% if scale not moving after 2 weeks."
+  },
+  {
+    "id": "meal_mg_2800_beginner",
+    "goal": "Muscle Gain",
+    "title": "2800 kcal Beginner Muscle Building Plan",
+    "content": "Muscle gain meal plan for beginners with 300 kcal surplus above estimated TDEE. Breakfast: 4-egg omelette with cheese, spinach and wholegrain toast plus orange juice (680 kcal, 42g protein, 55g carbs, 24g fat). Mid-morning: Cottage cheese with pineapple and granola (340 kcal, 28g protein, 42g carbs, 7g fat). Lunch: 200g turkey mince bolognese with pasta, mixed herbs, parmesan (720 kcal, 52g protein, 82g carbs, 18g fat). Pre-workout: Banana with peanut butter on rice cakes (320 kcal, 10g protein, 48g carbs, 10g fat). Post-workout: Whey protein shake with whole milk (280 kcal, 32g protein, 22g carbs, 6g fat). Dinner: Grilled salmon with mashed sweet potato and green beans (580 kcal, 42g protein, 52g carbs, 16g fat). Total: 2920 kcal, 206g protein, 301g carbs, 81g fat."
+  },
+  {
+    "id": "meal_vegan_muscle",
+    "goal": "Muscle Gain",
+    "title": "Vegan High-Protein Muscle Plan 2600 kcal",
+    "content": "Complete vegan muscle-building plan achieving 160g+ protein through plant sources only. Breakfast: Tofu scramble (200g firm tofu, nutritional yeast, turmeric, spinach) with sourdough toast and avocado (580 kcal, 38g protein, 52g carbs, 22g fat). Lunch: Tempeh and chickpea Buddha bowl with quinoa, roasted vegetables, tahini dressing (680 kcal, 44g protein, 72g carbs, 20g fat). Afternoon snack: Pea protein shake with oat milk, banana, almond butter (420 kcal, 35g protein, 48g carbs, 10g fat). Dinner: Red lentil and black bean curry with brown rice, coconut milk, spices (620 kcal, 32g protein, 88g carbs, 12g fat). Evening: Soy milk with dark chocolate, mixed nuts (280 kcal, 12g protein, 24g carbs, 16g fat). Total: 2580 kcal, 161g protein, 284g carbs, 80g fat. Supplement with B12, vitamin D, algae omega-3."
+  },
+  {
+    "id": "meal_keto_wl_female",
+    "goal": "Weight Loss",
+    "title": "Ketogenic Weight Loss Plan for Women",
+    "content": "Strict ketogenic plan under 30g net carbs/day for women targeting fat loss through ketosis. Breakfast: 3 eggs cooked in coconut oil with smoked salmon, avocado half, side of spinach sauteed in butter (520 kcal, 34g protein, 6g net carbs, 40g fat). Lunch: Large chicken Caesar salad with romaine, parmesan, bacon, full-fat Caesar dressing, no croutons (480 kcal, 38g protein, 6g net carbs, 34g fat). Snack: Fat bomb: cream cheese, almond butter, dark chocolate 85%+ (220 kcal, 5g protein, 4g net carbs, 22g fat). Dinner: Ribeye steak with roasted asparagus in olive oil and garlic butter (580 kcal, 46g protein, 6g net carbs, 42g fat). Total: 1800 kcal, 123g protein, 22g net carbs, 138g fat. Electrolytes critical: sodium 3-5g/day, potassium 3-4g, magnesium 300-500mg. Keto flu common in first 2 weeks."
+  },
+  {
+    "id": "meal_gluten_dairy_free",
+    "goal": "General Wellness",
+    "title": "Gluten-Free and Dairy-Free Balanced Plan",
+    "content": "Nutritionally complete plan eliminating both gluten and dairy simultaneously. Breakfast: Smoothie bowl with coconut yogurt, mixed berries, certified GF oat granola, chia seeds, hemp seeds (420 kcal, 18g protein, 52g carbs, 16g fat). Lunch: Rice noodle pad thai with tofu, bean sprouts, spring onions, tamari, lime, peanuts (no soy sauce - use tamari) (520 kcal, 24g protein, 68g carbs, 16g fat). Snack: Rice cakes with almond butter and banana (240 kcal, 6g protein, 36g carbs, 8g fat). Dinner: Baked cod with roasted sweet potato, green beans, olive oil, lemon, fresh herbs (460 kcal, 38g protein, 48g carbs, 10g fat). Total: 1640 kcal. Always read labels: many processed foods contain hidden gluten or dairy. Calcium sources without dairy: fortified plant milk, canned salmon with bones, kale, bok choy, almonds, tahini."
+  },
+  {
+    "id": "meal_halal_muscle",
+    "goal": "Muscle Gain",
+    "title": "Halal Muscle Building Plan",
+    "content": "High-protein halal-compliant muscle building meal plan. All meat must be halal certified. No pork or alcohol in any ingredient. Breakfast: Halal beef mince shakshuka with eggs, tomatoes, peppers, spices, wholegrain pitta (620 kcal, 44g protein, 52g carbs, 20g fat). Lunch: Grilled halal chicken shawarma wrap with hummus, tabbouleh, garlic sauce, wholegrain lavash (680 kcal, 48g protein, 62g carbs, 20g fat). Snack: Labneh with cucumber, olive oil, za'atar and pitta chips (320 kcal, 18g protein, 28g carbs, 16g fat). Dinner: Slow-cooked halal lamb shoulder with couscous, roasted root vegetables, mint yogurt (720 kcal, 52g protein, 72g carbs, 20g fat). Post-workout: Halal whey protein shake with dates and milk (360 kcal, 38g protein, 42g carbs, 4g fat). Total: 2700 kcal, 200g protein, 256g carbs, 80g fat."
+  },
+  {
+    "id": "meal_intermittent_fasting",
+    "goal": "Weight Loss",
+    "title": "Intermittent Fasting 16:8 Meal Plan",
+    "content": "Intermittent fasting 16:8 protocol: eat within 12pm-8pm window, fast from 8pm to 12pm. During fasting window: black coffee, plain tea, water only - no calories. First meal (12pm - break fast): Large nutrient-dense meal to break fast properly. Grilled salmon with quinoa, roasted vegetables, olive oil drizzle (620 kcal, 42g protein). Second meal (3-4pm): Snack plate with hummus, crudites, handful of mixed nuts, apple (380 kcal, 12g protein). Third meal (7-8pm - last before fast): Lean protein focus for overnight muscle preservation. Chicken breast stir fry with vegetables, brown rice (560 kcal, 48g protein). Daily total: 1560 kcal, 102g protein. Benefits: simplified eating, may improve insulin sensitivity, aids adherence for some. Not suitable for those with history of disordered eating, diabetics on medication, pregnant women."
+  },
+  {
+    "id": "meal_senior_wellness",
+    "goal": "General Wellness",
+    "title": "Nutrition Plan for Adults Over 60",
+    "content": "Nutrition plan optimised for adults over 60: higher protein needs, bone health focus, easier digestion. Breakfast: Fortified oat porridge with warm milk, sliced banana, ground flaxseeds, a few walnuts (420 kcal, 16g protein). Lunch: Easy-to-digest vegetable soup with lentils, whole grain roll with butter, orange (480 kcal, 22g protein). Afternoon: Warm milk or fortified plant milk with digestive biscuits (200 kcal, 8g protein). Dinner: Soft-cooked white fish (cod, haddock) with mashed potato, peas, white sauce (520 kcal, 38g protein). Special considerations: protein needs increase to 1.2-1.6g/kg after 60 due to anabolic resistance. Vitamin D and calcium critical for bone density. Fibre 25-30g/day for gut health. Stay hydrated - thirst sensation diminishes with age. Small frequent meals if appetite reduced."
+  },
+  {
+    "id": "meal_paleo_performance",
+    "goal": "Athletic Performance",
+    "title": "Paleo Athletic Performance Plan",
+    "content": "Paleo-compliant athletic performance plan: whole foods only, no grains, legumes, dairy or processed foods. Breakfast: Sweet potato and egg hash with leftover chicken, coconut oil, spinach, avocado (620 kcal, 38g protein, 42g carbs, 28g fat). Pre-workout: Dates (4-5) with almond butter and coconut water (320 kcal natural fast-acting carbs). Post-workout: Large smoothie with frozen banana, berries, egg white protein powder, almond milk, almond butter (480 kcal, 32g protein). Lunch: Grass-fed beef burger in lettuce wrap with sweet potato fries, guacamole, tomato salsa (680 kcal, 44g protein, 48g carbs, 28g fat). Dinner: Grilled wild salmon with roasted root vegetables (beetroot, parsnip, carrots), walnut pesto (620 kcal, 42g protein, 38g carbs, 28g fat). Total: 2720 kcal, 156g protein, 218g carbs, 132g fat."
+  },
+  {
+    "id": "meal_budget_plan",
+    "goal": "General Wellness",
+    "title": "Budget-Friendly Healthy Meal Plan",
+    "content": "High-nutrition meal plan using affordable ingredients under $8/day. Most economical protein sources: eggs ($0.20 each), canned tuna ($1.50), canned chickpeas ($0.80), frozen chicken thighs ($2/lb), dried lentils ($1/lb). Breakfast: Porridge oats with milk, banana, peanut butter (Cost: $0.80, 480 kcal, 18g protein). Lunch: Lentil soup made in bulk with carrots, celery, onion, canned tomatoes, cumin, paprika, wholegrain bread (Cost: $1.20, 520 kcal, 24g protein). Snack: 2 hard boiled eggs with an apple (Cost: $0.70, 220 kcal, 14g protein). Dinner: Canned tuna pasta with olive oil, capers, lemon, parsley, parmesan (Cost: $2.50, 580 kcal, 38g protein). Weekly batch cooking reduces waste and cost. Frozen vegetables retain nearly all nutrients and are cheaper than fresh."
+  },
+  {
+    "id": "meal_pcos_plan",
+    "goal": "General Wellness",
+    "title": "Anti-Inflammatory PCOS Nutrition Plan",
+    "content": "Nutrition plan for women with PCOS (Polycystic Ovary Syndrome): low glycaemic index, anti-inflammatory, hormone-supporting. KEY PRINCIPLES: Avoid refined carbohydrates and sugars which spike insulin. Prioritise fibre, protein and healthy fats at every meal to blunt glucose response. Anti-inflammatory foods: fatty fish, walnuts, berries, leafy greens, turmeric, ginger. Breakfast: 2 eggs with avocado, smoked salmon on rye toast (low GI) with berries (480 kcal, 30g protein, GI ~35). Lunch: Large mixed salad with grilled chicken, walnuts, pumpkin seeds, olive oil dressing, chickpeas (520 kcal, 36g protein, GI ~40). Dinner: Baked mackerel with roasted broccoli, cauliflower, turmeric, olive oil and quinoa (560 kcal, 38g protein, GI ~45). Helpful supplements: inositol, vitamin D, magnesium, omega-3. Always consult doctor for PCOS management."
+  }
+]

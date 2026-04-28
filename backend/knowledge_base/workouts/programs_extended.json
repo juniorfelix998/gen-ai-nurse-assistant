@@ -1,0 +1,65 @@
+[
+  {
+    "id": "workout_hiit_fat_loss",
+    "activity": "Moderately Active",
+    "goal": "Weight Loss",
+    "title": "HIIT Fat Loss Program 4 Weeks",
+    "content": "High-Intensity Interval Training program designed for maximum fat burn in minimum time. 4 days per week, 25-35 minutes per session. Monday (Lower body HIIT): Jump squats 40s/20s rest, Reverse lunges 40s/20s, Sumo squat pulses 40s/20s, Box step-ups 40s/20s. Repeat 4 rounds. Wednesday (Upper body HIIT): Burpees 30s/30s, Push-up to downward dog 40s/20s, Mountain climbers 40s/20s, Plank jacks 40s/20s. Repeat 4 rounds. Friday (Full body HIIT): Burpee broad jumps 30s/30s, Squat to press 40s/20s, Speed skaters 40s/20s, Tuck jumps 30s/30s. Repeat 4 rounds. Saturday (Active recovery): 30-45 min brisk walk, yoga, or swimming. Calorie burn: 300-500 kcal/session. EPOC effect burns additional 100-200 kcal post-workout. Not suitable for beginners - build 4 weeks base fitness first. Warm up 5 min and cool down 5 min every session."
+  },
+  {
+    "id": "workout_powerlifting",
+    "activity": "Very Active",
+    "goal": "Muscle Gain",
+    "title": "Powerlifting Program - Squat Bench Deadlift",
+    "content": "Competition powerlifting program focused on maximising squat, bench press and deadlift totals. 4 days per week. Monday (Squat focused): Competition squat 5x3 at 80-85% 1RM, Pause squat 3x3, Leg press 3x10, Romanian deadlift 3x8. Tuesday (Bench focused): Competition bench 5x3 at 80-85% 1RM, Close grip bench 3x5, Dumbbell flies 3x12, Tricep pushdowns 4x12. Thursday (Deadlift focused): Competition deadlift 4x2 at 80-85% 1RM, Deficit deadlift 3x3, Barbell rows 4x6, Pull-ups 3x max. Friday (Accessory): Overhead press 4x5, Lunges 3x10, Face pulls 4x15, Core work 15 min. Progress testing every 4-6 weeks. Competition prep: reduce volume, increase intensity final 4 weeks before meet. Caloric surplus of 300-500 kcal essential."
+  },
+  {
+    "id": "workout_running_5k",
+    "activity": "Lightly Active",
+    "goal": "Athletic Performance",
+    "title": "Couch to 5K Running Program",
+    "content": "8-week progressive running program for complete beginners targeting first 5K. Run 3 days per week with rest between sessions. Week 1-2: Alternate 60s run / 90s walk for 20 min total. Week 3-4: Alternate 90s run / 90s walk then 3 min run / 3 min walk. Week 5-6: Run 5 min / walk 3 min, increase to 8 min / 2 min. Week 7: Run 20 min continuously, 25 min. Week 8: 25 min run, 28 min, then full 30 min (approx 5km). Always warm up 5 min walking, cool down 5 min walking, stretch after. Proper running shoes essential to prevent injury. Common beginner mistake: going too fast too soon. Should be able to hold a conversation while running (zone 2). Strength train legs twice per week to prevent injury."
+  },
+  {
+    "id": "workout_swimming",
+    "activity": "Moderately Active",
+    "goal": "General Wellness",
+    "title": "Swimming Fitness Program",
+    "content": "Swimming fitness program for all-round conditioning, low impact, suitable for joint problems. 3-4 sessions per week, 45-60 min. Beginner session: 200m warm up easy freestyle, 4x50m freestyle with 30s rest, 4x50m backstroke with 30s rest, 200m cool down. Intermediate session: 400m warm up, 4x100m freestyle at moderate pace 60s rest, 4x50m breaststroke 45s rest, 4x25m sprint freestyle 30s rest, 200m cool down. Advanced session: 500m warm up, 10x100m at race pace 45s rest, 5x50m butterfly or backstroke 30s rest, 400m pull buoy cool down. Swimming burns 400-700 kcal per hour. Benefits: full body workout, zero impact on joints, improves lung capacity, suitable during pregnancy, excellent for recovery from injury. Technique matters more than speed for beginners."
+  },
+  {
+    "id": "workout_bodybuilding_split",
+    "activity": "Very Active",
+    "goal": "Muscle Gain",
+    "title": "Classic Bodybuilding 4-Day Split",
+    "content": "Classic bodybuilding upper/lower split with high volume for muscle hypertrophy. 4 days training, 3 rest. Monday (Chest and Triceps): Flat bench press 4x8-12, Incline dumbbell press 4x10-12, Cable crossovers 3x15, Tricep dips 3x10-12, EZ bar skull crushers 3x12, Tricep pushdowns 3x15. Tuesday (Back and Biceps): Barbell rows 4x8-10, Lat pulldowns 4x10-12, Seated cable rows 3x12, Single arm dumbbell rows 3x10, Barbell curls 3x10-12, Hammer curls 3x12. Thursday (Legs): Squats 4x8-10, Leg press 4x12-15, Romanian deadlift 3x10, Leg extensions 3x15, Leg curls 3x12, Standing calf raises 4x20. Friday (Shoulders and Abs): Overhead barbell press 4x8-10, Lateral raises 4x15, Rear delt flies 3x15, Face pulls 3x20, Plank 3x60s, Hanging leg raises 3x12. Rest 90-120 seconds between sets for hypertrophy."
+  },
+  {
+    "id": "workout_pregnancy_safe",
+    "activity": "Lightly Active",
+    "goal": "General Wellness",
+    "title": "Pregnancy-Safe Exercise Program",
+    "content": "Safe exercise program during pregnancy, approved for all trimesters with modifications. ALWAYS consult your GP or midwife before starting or continuing exercise during pregnancy. First trimester: continue pre-pregnancy exercise if comfortable, reduce intensity by 20%, avoid overheating, stay hydrated. Second trimester: avoid supine (lying on back) positions after 16 weeks, switch to side-lying or inclined positions. Avoid high impact after 20 weeks if uncomfortable. Third trimester: reduce intensity further, focus on walking, swimming, prenatal yoga, pelvic floor exercises. Safe exercises throughout: walking 30 min daily, swimming, stationary cycling, prenatal yoga, light resistance training. Pelvic floor exercises (Kegels) essential throughout. Stop immediately if: vaginal bleeding, contractions, severe shortness of breath, dizziness, chest pain, reduced fetal movement."
+  },
+  {
+    "id": "workout_desk_worker",
+    "activity": "Sedentary",
+    "goal": "General Wellness",
+    "title": "Exercise Plan for Desk Workers",
+    "content": "Exercise plan specifically addressing the health risks of prolonged sitting: poor posture, tight hip flexors, weak glutes, forward head posture, increased cardiovascular risk. Daily desk breaks every 60 minutes: 2 min standing and walking, shoulder rolls, neck stretches. Lunch break workout (20 min): Bodyweight squats 3x15 to counteract hip flexor tightening, Wall chest stretch 3x30s, Cat-cow for spine mobility, Glute bridges 3x15, Doorframe pec stretch. Evening workout 3x per week: Full body strength focusing on posterior chain (back, glutes, hamstrings). Deadlifts, rows, pull-ups to counteract forward posture. Ergonomics: monitor at eye height, chair at 90 degrees, feet flat. Standing desk for 2-4 hours daily reduces mortality risk. 10,000 steps daily target. NEAT (non-exercise activity thermogenesis) is critical for desk workers."
+  },
+  {
+    "id": "workout_martial_arts_conditioning",
+    "activity": "Very Active",
+    "goal": "Athletic Performance",
+    "title": "Martial Arts Conditioning Program",
+    "content": "Sports conditioning program for martial arts: MMA, boxing, BJJ, Muay Thai. Builds sport-specific strength, power, endurance and flexibility. Monday (Strength): Deadlifts 4x5, Weighted pull-ups 4x6, Box jumps 4x5, Farmer carries 3x40m, Medicine ball slams 3x10. Tuesday (Conditioning): 5x5 min rounds shadowboxing/pad work 1 min rest, 10x100m sprint 90s rest. Wednesday (Grappling specific): Shooting drills, grip strength work, neck bridges 3x sets, Core circuit: ab wheel, dragon flags, hanging leg raises. Thursday (Rest or technique only). Friday (Power): Power cleans 4x4, Plyometric push-ups 3x8, Lateral bounds 3x8 each, Battle ropes 4x30s. Saturday (Sparring or rolling plus conditioning finisher). Nutrition: carbohydrate periodization around hard training days. Minimum 1.8g protein per kg. Weight cutting for competition requires medical supervision."
+  },
+  {
+    "id": "workout_cycling_program",
+    "activity": "Moderately Active",
+    "goal": "Athletic Performance",
+    "title": "Indoor and Outdoor Cycling Training Plan",
+    "content": "12-week cycling improvement plan for recreational cyclists. Uses perceived exertion zones 1-5. Monday: Rest or easy spin 30 min zone 1-2. Tuesday: Intervals - 4x8 min at zone 4 (hard but sustainable), 3 min easy between. Wednesday: Easy 45 min zone 2 with 4x30s spin-ups. Thursday: Rest. Friday: Tempo ride 45 min zone 3 sustained. Saturday: Long ride 90-180 min zone 2 (this is the key session - builds aerobic base). Sunday: Rest or easy yoga. Key metrics to track: FTP (functional threshold power), average speed on standard route, heart rate at given power. Nutrition on bike: 30-60g carbs per hour for rides over 90 min. Use real food: bananas, dates, rice cakes, plus electrolytes. Saddle height critical for power and knee health. Bike fit recommended for serious cyclists."
+  }
+]

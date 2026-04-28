@@ -1,0 +1,32 @@
+[
+  {
+    "id": "nutrition_macros_guide",
+    "title": "Macronutrient Targets by Goal",
+    "content": "Daily macronutrient targets by fitness goal. Weight loss: protein 1.8-2.2g/kg, carbs 2-3g/kg, fat 0.8-1.2g/kg, total deficit 300-500 kcal below TDEE. Muscle gain: protein 1.6-2.2g/kg, carbs 4-6g/kg, fat 1.0-1.5g/kg, surplus 300-500 kcal above TDEE. General wellness: protein 1.2-1.6g/kg, carbs 3-5g/kg, fat 1.0-1.5g/kg, maintenance calories. Athletic performance: protein 1.4-1.7g/kg, carbs 6-10g/kg training days, fat 1.0-1.5g/kg. Calorie calculation: TDEE = BMR x activity factor. BMR (Mifflin-St Jeor): men = 10xweight + 6.25xheight - 5xage + 5, women = 10xweight + 6.25xheight - 5xage - 161."
+  },
+  {
+    "id": "nutrition_hydration",
+    "title": "Hydration Guidelines",
+    "content": "Daily water intake recommendations. General baseline: 35ml per kg bodyweight. Sedentary 70kg person: 2.45L minimum. Active person: add 500ml per hour of exercise. Signs of dehydration: dark urine, fatigue, headache, poor performance. Hydration timing: 500ml on waking, 200ml before each meal, 500ml before exercise, 200ml every 20 min during exercise, 500ml post exercise. Electrolytes important during exercise over 60 minutes: sodium, potassium, magnesium. Sports drinks appropriate for exercise over 90 minutes. Coffee and tea count toward fluid intake. Alcohol is dehydrating — add extra water."
+  },
+  {
+    "id": "nutrition_calorie_deficit",
+    "title": "Safe Caloric Deficit for Weight Loss",
+    "content": "Evidence-based caloric deficit guidelines. Safe deficit: 300-750 kcal/day produces 0.3-0.7kg loss per week. Maximum safe deficit: 1000 kcal/day, never below 1200 kcal/day for women or 1500 kcal/day for men without medical supervision. Extreme deficits cause muscle loss, metabolic adaptation, nutritional deficiencies, hormonal disruption. Protein minimum during deficit: 2.0g per kg bodyweight to preserve muscle. Strength training during deficit critical for muscle retention. Aim for 80% of weight lost as fat, 20% maximum muscle. Realistic expectations: 0.5-1kg per week sustainable, 1-2kg initial water weight."
+  },
+  {
+    "id": "nutrition_protein_sources",
+    "title": "High Quality Protein Sources",
+    "content": "Complete and incomplete protein sources ranked by quality. Animal proteins (complete, all essential amino acids): chicken breast 31g/100g, tuna 30g/100g, salmon 25g/100g, beef 26g/100g, eggs 13g/100g, Greek yogurt 10g/100g, cottage cheese 11g/100g, milk 3.5g/100g. Plant proteins (combine for complete profile): tofu 8g/100g, tempeh 19g/100g, edamame 11g/100g, lentils 9g/100g cooked, chickpeas 9g/100g cooked, black beans 8g/100g, quinoa 4g/100g cooked (complete), seitan 25g/100g. Protein timing: distribute 25-40g per meal for optimal muscle protein synthesis. Pre and post workout: consume within 2 hour window."
+  },
+  {
+    "id": "nutrition_micronutrients",
+    "title": "Essential Micronutrients for Active People",
+    "content": "Key micronutrients for fitness and health. Iron: essential for oxygen transport, women need 18mg/day, men 8mg/day. Sources: red meat, spinach, lentils. Vitamin D: bone health, immune function, 600-2000 IU/day, sunlight exposure. Magnesium: muscle function, sleep, 300-400mg/day. Sources: nuts, seeds, dark chocolate, leafy greens. Zinc: immune function, testosterone, wound healing, 8-11mg/day. Sources: meat, shellfish, legumes. Omega-3: anti-inflammatory, heart health, 1-3g EPA/DHA per day. Sources: fatty fish, walnuts, flaxseeds, algae oil. B12: nerve function, energy, found only in animal products or fortified foods, vegans must supplement."
+  },
+  {
+    "id": "nutrition_meal_timing",
+    "title": "Meal Timing and Frequency",
+    "content": "Evidence-based meal timing for performance and body composition. Total daily intake matters more than timing for weight loss. For muscle gain timing is moderately important. Pre-workout 1-3 hours: mixed meal with carbs and protein 300-500 kcal. Post-workout within 2 hours: 25-40g protein with carbohydrates for recovery. Meal frequency: 3-6 meals per day all produce similar results if total calories and protein match. Intermittent fasting 16:8 is effective for adherence for some individuals. Avoid exercising fasted if training is high intensity. Bedtime protein (casein/cottage cheese) may enhance overnight recovery. Consistency and adherence more important than optimal timing."
+  }
+]

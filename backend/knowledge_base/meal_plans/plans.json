@@ -1,0 +1,62 @@
+[
+  {
+    "id": "meal_weight_loss_1",
+    "goal": "Weight Loss",
+    "title": "1400 kcal Weight Loss Day",
+    "content": "Weight loss meal plan targeting 1400 kcal/day with high protein to preserve muscle during caloric deficit. Breakfast: Greek yogurt with berries and chia seeds (320 kcal, 28g protein). Lunch: Grilled chicken breast salad with olive oil dressing (480 kcal, 42g protein). Dinner: Baked salmon with roasted broccoli and sweet potato (460 kcal, 36g protein). Snack: Apple with almond butter (190 kcal, 4g protein). Total: 1450 kcal, 110g protein, 130g carbs, 48g fat. Suitable for sedentary to lightly active individuals targeting 0.5kg/week loss."
+  },
+  {
+    "id": "meal_weight_loss_2",
+    "goal": "Weight Loss",
+    "title": "1200 kcal Aggressive Deficit",
+    "content": "Aggressive weight loss meal plan at 1200 kcal minimum safe threshold. High protein (120g+) to minimise muscle loss. Focus on volume eating: vegetables, lean protein, limited starches. Breakfast: Egg white omelette with spinach and mushrooms (220 kcal). Lunch: Large tuna salad with mixed greens no dressing (380 kcal). Dinner: Grilled white fish with steamed vegetables (350 kcal). Snack: Cottage cheese with cucumber (150 kcal). WARNING: Below 1200 kcal requires medical supervision."
+  },
+  {
+    "id": "meal_muscle_gain_1",
+    "goal": "Muscle Gain",
+    "title": "3000 kcal Muscle Building Day",
+    "content": "Muscle gain meal plan with 300 kcal surplus above TDEE. Prioritises protein synthesis timing. Breakfast: 4 whole eggs scrambled with oats and banana (650 kcal, 38g protein). Pre-workout: Protein shake with milk and peanut butter (450 kcal, 40g protein). Lunch: 200g chicken breast with brown rice and broccoli (620 kcal, 50g protein). Post-workout: Greek yogurt with granola (350 kcal, 22g protein). Dinner: Beef stir fry with noodles and vegetables (780 kcal, 45g protein). Total 2850 kcal, 195g protein. Suitable for moderately active to very active individuals."
+  },
+  {
+    "id": "meal_muscle_gain_vegetarian",
+    "goal": "Muscle Gain",
+    "title": "Vegetarian Muscle Building Plan",
+    "content": "High-protein vegetarian muscle gain plan achieving 160g+ protein without meat. Breakfast: Tofu scramble with quinoa and nutritional yeast (580 kcal, 42g protein). Lunch: Lentil and chickpea bowl with Greek yogurt dressing (620 kcal, 38g protein). Dinner: Paneer curry with brown rice and dhal (750 kcal, 44g protein). Snacks: Cottage cheese, protein smoothie with pea protein, edamame. Key sources: Greek yogurt, cottage cheese, eggs, lentils, chickpeas, tofu, tempeh, seitan, paneer. Target 2.0g protein per kg bodyweight."
+  },
+  {
+    "id": "meal_wellness_balanced",
+    "goal": "General Wellness",
+    "title": "Balanced Mediterranean Wellness Plan",
+    "content": "General wellness plan based on Mediterranean diet principles. Anti-inflammatory, heart-healthy, sustainable long-term. Breakfast: Whole grain toast with avocado and poached eggs (420 kcal). Lunch: Large salad with olive oil, feta, olives, grilled vegetables (480 kcal). Dinner: Baked fish or chicken with roasted vegetables and legumes (550 kcal). Daily: Handful of mixed nuts, fresh fruit, herbal tea. Emphasises whole foods, healthy fats, lean proteins, minimal processed foods. 1800-2200 kcal depending on activity. Rich in omega-3, antioxidants, fibre."
+  },
+  {
+    "id": "meal_endurance_athlete",
+    "goal": "Athletic Performance",
+    "title": "Endurance Athlete Carb-Periodised Plan",
+    "content": "Endurance performance nutrition with carbohydrate periodisation. High carb on training days, moderate on rest days. Training day: Oatmeal with banana pre-run (450 kcal), sports drink during, pasta with lean meat post (800 kcal), total 3200+ kcal, 65% carbohydrate. Rest day: Lower carb 2400 kcal, higher fat and protein. Key principle: carbohydrate fuels performance, protein repairs muscle. Pre-race: carbohydrate loading 3 days prior. Hydration: 500ml water 2h before, 200ml every 20min during exercise."
+  },
+  {
+    "id": "meal_vegan_plan",
+    "goal": "General Wellness",
+    "title": "Complete Vegan Nutrition Plan",
+    "content": "Nutritionally complete vegan plan addressing common deficiencies: B12, iron, zinc, omega-3, calcium, vitamin D. Breakfast: Fortified oat milk porridge with flaxseeds and berries. Lunch: Tofu and vegetable stir fry with tempeh and brown rice. Dinner: Lentil soup with crusty bread and nutritional yeast. Supplements essential: B12 (methylcobalamin), vitamin D3 (vegan), algae omega-3, potentially zinc. Iron absorption: pair plant iron with vitamin C, avoid tea/coffee with meals. Calcium sources: fortified plant milk, tofu, kale, almonds, tahini."
+  },
+  {
+    "id": "meal_keto_plan",
+    "goal": "Weight Loss",
+    "title": "Ketogenic Diet Plan",
+    "content": "Ketogenic meal plan: 70% fat, 25% protein, 5% carbs (under 50g net carbs/day). Breakfast: Eggs cooked in butter with avocado and bacon (550 kcal, 5g carbs). Lunch: Chicken salad with full-fat mayo, celery, walnuts (520 kcal, 4g carbs). Dinner: Ribeye steak with roasted asparagus in olive oil (680 kcal, 6g carbs). Snacks: Cheese, macadamia nuts, pork rinds. Keto-adaptation takes 2-4 weeks with possible keto flu symptoms. Not suitable combined with vegan diet. Contraindicated for those with liver or pancreatic conditions."
+  },
+  {
+    "id": "meal_gluten_free",
+    "goal": "General Wellness",
+    "title": "Gluten-Free Balanced Plan",
+    "content": "Gluten-free meal plan avoiding wheat, barley, rye, and contaminated oats. Safe grains: rice, quinoa, certified GF oats, buckwheat, millet, polenta. Breakfast: Smoothie bowl with GF granola (380 kcal). Lunch: Rice and bean bowl with guacamole (520 kcal). Dinner: Grilled salmon with quinoa and roasted vegetables (560 kcal). Always check labels: soy sauce, gravies, processed meats often contain hidden gluten. Use tamari instead of soy sauce. Naturally GF: all fresh meats, fish, eggs, dairy, fruits, vegetables, legumes."
+  },
+  {
+    "id": "meal_high_protein_snacks",
+    "goal": "Muscle Gain",
+    "title": "High Protein Snack Guide",
+    "content": "High protein snacks for muscle gain and satiety between meals. Each option provides 15-30g protein. Options: Greek yogurt 170g (17g protein), cottage cheese 200g (25g protein), hard boiled eggs x2 (12g protein), tuna pouch (25g protein), edamame 200g (17g protein), protein shake with milk (30g protein), string cheese x2 with turkey slices (18g protein), roasted chickpeas 100g (19g protein). Timing: consume protein within 2h post-workout for muscle protein synthesis. Total daily protein 1.6-2.2g per kg bodyweight for muscle gain."
+  }
+]
