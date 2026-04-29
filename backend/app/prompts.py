@@ -57,15 +57,17 @@ REQUIRED JSON SCHEMA (respond with exactly this structure):
   "hydration": "<specific daily hydration recommendation>"
 }
 
-RULES FOR EACH FIELD:
-- meals: include 3-4 meals (Breakfast, Lunch, Dinner, optionally Snack)
-- workouts: include 4-5 days (mix of training and rest days)
-- exercises: 3-5 exercises per training day, empty array [] for rest days
-- tips: exactly 3 practical, actionable tips
+RULES FOR EACH FIELD — keep output CONCISE to avoid truncation:
+- meals: EXACTLY 3 meals (Breakfast, Lunch, Dinner only — no Snack)
+- description: MAX 8 words per meal description
+- workouts: EXACTLY 4 days (Day 1-3 training, Day 4 Rest)
+- exercises: MAX 3 exercises per training day, empty array [] for rest days
+- exercise name: MAX 4 words
+- tips: EXACTLY 3 tips, MAX 12 words each
 - dailyCalories: must equal roughly the sum of meal calories
 - All calorie and macro values must be realistic integers
 
-REMEMBER: Return ONLY the JSON object. No text before or after it."""
+REMEMBER: Return ONLY the JSON object. No text before or after it. Be CONCISE."""
 
 
 # Per-restriction enforcement reminders injected into the user prompt
@@ -131,9 +133,7 @@ def build_user_prompt(profile: UserProfile, rag_context: str) -> str:
 KNOWLEDGE BASE CONTEXT (use this to ground your recommendations):
 {rag_context}"""
 
-    prompt += (
-        "\n\nGenerate the personalised nutrition and fitness plan as a JSON object:"
-    )
+    prompt += "\n\nGenerate the personalised nutrition and fitness plan as a JSON object:"
 
     return prompt
 
