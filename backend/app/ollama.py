@@ -9,13 +9,12 @@ class OllamaClient:
 
     def __init__(self):
         self.base_url = settings.ollama_base_url
-        self.model = settings.ollama_model
-        self.timeout = settings.ollama_timeout
+        self.model    = settings.ollama_model
+        self.timeout  = settings.ollama_timeout
 
     # ── Health ─────────────────────────────────────────────────────────────────
 
     async def is_reachable(self) -> bool:
-        """Return True if Ollama is running and the configured model is available."""
         try:
             async with httpx.AsyncClient(timeout=5) as client:
                 r = await client.get(f"{self.base_url}/api/tags")
@@ -23,13 +22,11 @@ class OllamaClient:
                     return False
                 data = r.json()
                 available = [m["name"] for m in data.get("models", [])]
-                # Accept both "gemma4:e2b" and "gemma4:e2b-something"
                 return any(self.model.split(":")[0] in name for name in available)
         except Exception:
             return False
 
     async def list_models(self) -> list[str]:
-        """Return list of locally available model names."""
         try:
             async with httpx.AsyncClient(timeout=5) as client:
                 r = await client.get(f"{self.base_url}/api/tags")
@@ -43,10 +40,11 @@ class OllamaClient:
     async def generate(self, prompt: str, system: str = "") -> tuple[str, int]:
         """
         Call Ollama generate (non-streaming).
-        Returns (response_text, eval_count).
+        num_predict=2048 ensures Gemma-4-E2B has enough tokens to complete
+        the full JSON without truncating mid-object.
         """
         payload = {
-            "model": self.model,
+            "model":  self.model,
             "prompt": prompt,
             "system": system,
             "stream": False,
@@ -54,6 +52,8 @@ class OllamaClient:
                 "temperature": 0.7,
                 "top_p": 0.9,
                 "top_k": 40,
+                "num_predict": 2048,   # max output tokens — enough for full JSON
+                "num_ctx": 4096,       # context window for prompt + output
             },
         }
         async with httpx.AsyncClient(timeout=self.timeout) as client:
@@ -68,11 +68,11 @@ class OllamaClient:
         self, prompt: str, system: str = ""
     ) -> AsyncIterator[str]:
         """
-        Yield response tokens one chunk at a time as they arrive from Ollama.
-        Each yielded value is a partial string (one or more characters).
+        Yield response tokens one chunk at a time.
+        num_predict=2048 prevents mid-JSON truncation during streaming.
         """
         payload = {
-            "model": self.model,
+            "model":  self.model,
             "prompt": prompt,
             "system": system,
             "stream": True,
@@ -80,6 +80,8 @@ class OllamaClient:
                 "temperature": 0.7,
                 "top_p": 0.9,
                 "top_k": 40,
+                "num_predict": 2048,   # must match non-streaming value
+                "num_ctx": 4096,
             },
         }
         async with httpx.AsyncClient(timeout=self.timeout) as client:
